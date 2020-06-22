@@ -1,0 +1,1 @@
+Added a [HAL Types Library](https://github.com/evert/hal-types/blob/master/src/index.ts) to assist me with HAL logic.
